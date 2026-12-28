@@ -143,7 +143,7 @@ legnagyobb lap ≥ 2048, idő előtti befejezésnél **befejezett**, különben 
 Amikor egy játék véget ér, a készlet egyszer rögzíti a `localStorage`-ben az `arcade.stats.2048` kulcs alatt
 (`best`, `plays`, `wins`, `totalScore`, `totalSeconds`, `lastScore`, `lastPlayedAt`).
 A régi `2048.highScore` kulcsot átvesszük és szinkronban tartjuk, így a korábbi buildek megőrzik a rekordodat.
-Az állapotsáv **Pont · Rekord · Legnagyobb lap · Lépések · Idő** adatokat mutat.
+Az állapotsáv **Pont · Rekord · Max. lap · Lépések · Idő** adatokat mutat.
 
 ## 💾 Automatikus mentés és folytatás
 

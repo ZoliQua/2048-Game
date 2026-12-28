@@ -143,7 +143,7 @@ größte Kachel ≥ 2048 ist, bei vorzeitigem Beenden **beendet**, sonst **vorbe
 Endet ein Spiel, erfasst das Kit es einmal im `localStorage` unter `arcade.stats.2048`
 (`best`, `plays`, `wins`, `totalScore`, `totalSeconds`, `lastScore`, `lastPlayedAt`).
 Der alte Schlüssel `2048.highScore` wird übernommen und synchron gehalten, sodass ältere Builds ihren Rekord behalten.
-Die Statistikleiste zeigt **Punkte · Bestwert · Höchste Kachel · Züge · Zeit**.
+Die Statistikleiste zeigt **Punkte · Rekord · Höchste Kachel · Züge · Zeit**.
 
 ## 💾 Autosave & Fortsetzen
 
