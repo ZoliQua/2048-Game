@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Egy minimális, típusbiztos 2048 **React 18**, **Vite** és **TypeScript** alapokon – billentyűzettel és érintéssel is játszható, rácsalapú DOM, nincs canvas, játékmotor vagy animációs könyvtár.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike.
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonégy játékának egyike.
 
 [![CI](https://github.com/ZoliQua/2048-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/2048-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -58,6 +58,9 @@ Minden játék önálló repó, amely a portálba is becsatlakozik. Egy közös 
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
 | 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
 | 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
+| ⭕ Malom | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Stratégia |
+| 🎲 Kockapóker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Kocka |
+| 🚀 Rakétavédelem | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Lövöldözős |
 
 ## ✨ Funkciók
 
